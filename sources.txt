@@ -1,0 +1,17 @@
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Application\DTOs\Requests\CreateProductRequest.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Application\DTOs\Requests\TransactionRequest.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Application\DTOs\Responses\ProductResponse.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Application\UseCases\InventoryService.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Application\UseCases\ProductService.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Domain\Entities\InventoryTicket.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Domain\Entities\InventoryTicketDetail.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Domain\Entities\Product.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Domain\enums\TicketType.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Domain\exceptions\DomainException.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Domain\repositories\InventoryTicketRepository.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Domain\repositories\ProductRepository.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Infrastructure\Data\FileDbContext.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Infrastructure\Repositories\InventoryTicketRepositoryImpl.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Infrastructure\Repositories\ProductRepositoryImpl.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Presentation\Main.java
+c:\Users\HOA\Downloads\QuanLyNhaHang\src\main\java\RestaurantInventory\Presentation\UI\ConsoleMenu.java
